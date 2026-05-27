@@ -29,7 +29,8 @@ python3 build_genome_combined_150M.py --delete-src
 
 ## 有序 / 随机套（旧 sorted min/max，可选）
 
-脚本：`build_sorted_and_random_two_phase_bins.py`（需 200M 源；与 combined 键集 **不同**）
+脚本：`build_sorted_and_random_two_phase_bins.py`（本仓库根目录；需 200M 源；与 combined 键集 **不同**）  
+批量 baseline：`run_genome_sorted_random_baseline_sweep.sh`。完整复现步骤见 `MIGRATION_AND_REPRODUCE.md`。
 
 | 文件 | 说明 |
 |------|------|
