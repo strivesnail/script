@@ -12,13 +12,17 @@
 
 ## 编译
 
-**推荐（RocksDB + bench 一键）**：在脚本仓库根目录
+**推荐（完整重编 librocksdb.a + rocksdb_bench）**：在脚本仓库根目录
 
 ```bash
 cd /path/to/scripts_for_other_machine
 export ROCKSDB_DIR=/path/to/rocksdb   # model 分支源码树
-bash compile_all.sh
+bash compile_rocksdb_complete.sh
 ```
+
+会 `make clean` + `static_lib`（含 `ROCKSDB_ML_PREDICT_PYTHON=1`），再链上新库编 bench。改 `.cc` 后也应走此脚本，避免库与 bench 不同步。
+
+轻量一键（不 clean、不 ML 标志）：`bash compile_all.sh`
 
 仅编 bench：
 
