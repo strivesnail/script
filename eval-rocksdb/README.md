@@ -12,9 +12,19 @@
 
 ## 编译
 
+**推荐（RocksDB + bench 一键）**：在脚本仓库根目录
+
+```bash
+cd /path/to/scripts_for_other_machine
+export ROCKSDB_DIR=/path/to/rocksdb   # model 分支源码树
+bash compile_all.sh
+```
+
+仅编 bench：
+
 ```bash
 cd eval-rocksdb
-export ROCKSDB_DIR=/path/to/rocksdb   # 指向 model 分支编好的树
+export ROCKSDB_DIR=/path/to/rocksdb
 bash compile.sh
 # 生成 ./rocksdb_bench
 ```
